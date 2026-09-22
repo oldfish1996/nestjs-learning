@@ -4,9 +4,13 @@ import {
   HttpStatus,
   ParseBoolPipe,
   ParseIntPipe,
+  Post,
   Query,
+  Body,
+  ValidationPipe,
 } from "@nestjs/common";
 import { PipeTestService } from "./pipe-test.service";
+import { Ddd } from "./dto/ddd.dto";
 
 @Controller()
 export class PipeTestController {
@@ -38,5 +42,10 @@ export class PipeTestController {
     ccc: string,
   ): string {
     return `ccc: ${ccc}; typeof ccc: ${typeof ccc}`;
+  }
+
+  @Post("ddd")
+  ddd(@Body(new ValidationPipe()) obj: Ddd) {
+    console.log("obj:", obj);
   }
 }
