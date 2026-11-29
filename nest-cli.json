@@ -78,6 +78,15 @@
         ]
       }
     },
+    "event-emitter": {
+      "type": "application",
+      "root": "apps/event-emitter",
+      "entryFile": "main",
+      "sourceRoot": "apps/event-emitter/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/event-emitter/tsconfig.app.json"
+      }
+    },
     "fastify-test": {
       "type": "application",
       "root": "apps/fastify-test",
