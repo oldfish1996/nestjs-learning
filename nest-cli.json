@@ -267,6 +267,15 @@
         "tsConfigPath": "apps/register-login/tsconfig.app.json"
       }
     },
+    "request-log": {
+      "type": "application",
+      "root": "apps/request-log",
+      "entryFile": "main",
+      "sourceRoot": "apps/request-log/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/request-log/tsconfig.app.json"
+      }
+    },
     "schedule-task": {
       "type": "application",
       "root": "apps/schedule-task",
